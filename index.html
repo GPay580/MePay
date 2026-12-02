@@ -437,14 +437,14 @@ tailwind.config = {
 
   // ---------- Countries & regions ----------
   var PRIORITY = ['Pakistan', 'India', 'Bangladesh', 'Nigeria', 'Egypt', 'United Arab Emirates', 'Saudi Arabia', 'Qatar', 'Kenya', 'Philippines', 'Indonesia', 'Brazil', 'Turkey', 'Sri Lanka', 'South Africa', 'United Kingdom', 'United States', 'Canada', 'Australia', 'Germany', 'France'];
-  var OTHERS = ['Afghanistan', 'Albania', 'Algeria', 'Andorra', 'Angola', 'Argentina', 'Armenia', 'Austria', 'Azerbaijan', 'Bahrain', 'Belgium', 'Bolivia', 'Chile', 'China', 'Colombia', 'Costa Rica', 'Czech Republic', 'Denmark', 'Dominican Republic', 'Ecuador', 'Ethiopia', 'Finland', 'Ghana', 'Greece', 'Hungary', 'Iraq', 'Ireland', 'Israel', 'Italy', 'Japan', 'Jordan', 'Kuwait', 'Lebanon', 'Malaysia', 'Mexico', 'Morocco', 'Netherlands', 'New Zealand', 'Norway', 'Oman', 'Peru', 'Poland', 'Portugal', 'Romania', 'Russia', 'Singapore', 'South Korea', 'Spain', 'Sweden', 'Switzerland', 'Thailand', 'Ukraine', 'Vietnam'];
+  var OTHERS = ['Afghanistan', 'Albania', 'Algeria', 'American Samoa', 'Andorra', 'Angola', 'Argentina', 'Armenia', 'Austria', 'Azerbaijan', 'Bahrain', 'Belgium', 'Bolivia', 'Chile', 'China', 'Colombia', 'Costa Rica', 'Czech Republic', 'Denmark', 'Dominican Republic', 'Ecuador', 'Ethiopia', 'Finland', 'Ghana', 'Greece', 'Guatemala', 'Hungary', 'Iraq', 'Ireland', 'Israel', 'Italy', 'Japan', 'Jordan', 'Kuwait', 'Lebanon', 'Malaysia', 'Mexico', 'Morocco', 'Netherlands', 'New Zealand', 'Norway', 'Oman', 'Peru', 'Poland', 'Portugal', 'Romania', 'Russia', 'Singapore', 'South Korea', 'Spain', 'Sweden', 'Switzerland', 'Thailand', 'Ukraine', 'Venezuela', 'Vietnam'];
   var COUNTRIES = PRIORITY.concat(OTHERS.sort());
 
   var REGIONS = {
     southasia: ['Pakistan', 'India', 'Bangladesh', 'Sri Lanka', 'Afghanistan'],
     mena: ['United Arab Emirates', 'Saudi Arabia', 'Qatar', 'Egypt', 'Algeria', 'Bahrain', 'Iraq', 'Jordan', 'Kuwait', 'Lebanon', 'Morocco', 'Oman', 'Turkey'],
     africa: ['Nigeria', 'Kenya', 'South Africa', 'Ghana', 'Ethiopia', 'Angola'],
-    latam: ['Brazil', 'Argentina', 'Bolivia', 'Chile', 'Colombia', 'Costa Rica', 'Dominican Republic', 'Ecuador', 'Mexico', 'Peru'],
+    latam: ['Brazil', 'Argentina', 'Bolivia', 'Chile', 'Colombia', 'Costa Rica', 'Dominican Republic', 'Ecuador', 'Guatemala', 'Mexico', 'Peru', 'Venezuela'],
     seasia: ['Philippines', 'Indonesia', 'Malaysia', 'Singapore', 'Thailand', 'Vietnam']
   };
   function regionOf(country) {
@@ -618,9 +618,9 @@ tailwind.config = {
   var WISE_LOCAL = ['AUD', 'CAD', 'EUR', 'GBP', 'HUF', 'NZD', 'PHP', 'SGD', 'USD'];
   var WISE_SWIFT = { USD: 6.11, GBP: 2.16, EUR: 2.39 };
   var WISE_MIN_PCT = 0.23;
-  var AIRTM_ACH = { 'Argentina': { p: 0.5 }, 'Bolivia': { p: 0.5, max: 1000 }, 'Brazil': { p: 0, max: 1000 }, 'Colombia': { f: 0.5, p: 0.5, max: 10 }, 'Dominican Republic': { f: 0.5, p: 0.5, max: 10 }, 'Indonesia': { f: 0.5, p: 0.5, max: 10 } };
-  var AIRTM_FEDNOW = { 'Argentina': { p: 0.5, max: 10000 }, 'Bolivia': { p: 0.5, max: 10000 }, 'Brazil': { p: 0, max: 1000 }, 'Colombia': { f: 0.5, p: 0.5, max: 10 }, 'Dominican Republic': { f: 0.5, p: 0.5, max: 10 }, 'Indonesia': { f: 0.5, p: 0.5, max: 10 } };
-  var AIRTM_WIRE = { 'Argentina': { f: 10, p: 0.5 }, 'Bolivia': { f: 10, p: 0.5, max: 10 }, 'Brazil': { f: 10, p: 0, max: 1000 }, 'Colombia': { f: 10, p: 0.5, max: 10 }, 'Dominican Republic': { f: 10, p: 0.5, max: 10 }, 'Indonesia': { f: 10, p: 0.5, max: 10 }, 'Nigeria': { f: 10, p: 1.8, max: 100 }, 'Philippines': { f: 10, p: 1.8, max: 100 }, 'Turkey': { f: 10, p: 1.8, max: 100 } };
+  var AIRTM_ACH = { 'Argentina': { p: 0.5 }, 'American Samoa': { p: 1.8 }, 'Bolivia': { p: 0.5, max: 1000 }, 'Brazil': { p: 0, max: 1000 }, 'Colombia': { f: 0.5, p: 0.5, max: 10 }, 'Dominican Republic': { f: 0.5, p: 0.5, max: 10 }, 'Guatemala': { f: 1, p: 0, max: 10000 }, 'Indonesia': { f: 0.5, p: 0.5, max: 10 }, 'Venezuela': { f: 0.7, p: 0.5 } };
+  var AIRTM_FEDNOW = { 'Argentina': { p: 0.5, max: 10000 }, 'Bolivia': { p: 0.5, max: 10000 }, 'Brazil': { p: 0, max: 1000 }, 'Colombia': { f: 0.5, p: 0.5, max: 10 }, 'Dominican Republic': { f: 0.5, p: 0.5, max: 10 }, 'Guatemala': { f: 1, p: 0, max: 10000 }, 'Indonesia': { f: 0.5, p: 0.5, max: 10 }, 'Venezuela': { f: 0.7, p: 0.5 } };
+  var AIRTM_WIRE = { 'Argentina': { f: 10, p: 0.5 }, 'Bolivia': { f: 10, p: 0.5, max: 10 }, 'Brazil': { f: 10, p: 0, max: 1000 }, 'Colombia': { f: 10, p: 0.5, max: 10 }, 'Dominican Republic': { f: 10, p: 0.5, max: 10 }, 'Guatemala': { f: 11, p: 0, max: 10000 }, 'Indonesia': { f: 10, p: 0.5, max: 10 }, 'Nigeria': { f: 10, p: 1.8, max: 100 }, 'Philippines': { f: 10, p: 1.8, max: 100 }, 'Turkey': { f: 10, p: 1.8, max: 100 }, 'Venezuela': { f: 0.7, p: 0.5 } };
   var AIRTM_UK_RESTRICTED = ['Afghanistan', 'Algeria', 'Belarus', 'Burundi', 'Central African Republic', 'China', 'Democratic Republic of the Congo', 'Cuba', 'Eritrea', 'Guinea-Bissau', 'Iran', 'Iraq', 'Japan', 'Lebanon', 'Libya', 'Mali', 'Myanmar', 'North Korea', 'Russia', 'Somalia', 'South Sudan', 'Sudan', 'Syria', 'Tunisia', 'Venezuela', 'Yemen'];
   var AIRTM_SEND_11 = ['United Kingdom', 'Indonesia', 'Nigeria', 'Canada', 'Turkey', 'Bangladesh'];
   var AIRTM_P2P_NOTE = 'Cashing out to local currency through Airtm\'s P2P marketplace costs extra (cashier commission plus Airtm service and escrow fees). Airtm does not publish a fixed rate for this; the total is shown in the app before you confirm.';
